@@ -42,10 +42,18 @@ An employee request management application designed to centralize request submis
 
 ```text
 Power-Platform/
+│
+├── README.md
+│
 └── PowerApps/
     └── Employee-Request-Tracker/
         ├── README.md
         ├── EmployeeRequestTracker.zip
-        └── Screenshots/
+        │
+        ├── Screenshots/
+        │   └── 3 screenshots
+        │
+        └── Sample-Data/
+            └── Employee-Requests-Sample.xlsx
 ```
 
