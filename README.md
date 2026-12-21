@@ -54,6 +54,6 @@ Power-Platform/
         │   └── 3 screenshots
         │
         └── Sample-Data/
-            └── Employee-Requests-Sample.xlsx
+            └── Employee-Requests.xlsx
 ```
 
